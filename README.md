@@ -26,13 +26,12 @@ The dashboard is divided into several sections, each focusing on a key HR metric
 - **DAX (Data Analysis Expressions):** Used to create custom measures for Average Salary and Staff Counts.
 
 ## 📁 Project Structure
-- `FirstDashboardPDF.pdf`: A PDF export of the final dashboard.
+- `DashboardPDF.pdf`: A PDF export of the final dashboard.
 - `HR_Data_Source.csv` *(Optional: If you have the data file, add it here)*: The raw dataset used for analysis.
 - `HR_Analytics.pbix`: The original Power BI file for interactive viewing.
 
 ## 🚀 How to View
 1. **Interactive Version:** If you have Power BI Desktop installed, download and open the `.pbix` file.
-2. **Static Version:** View the `FirstDashboardPDF.pdf` in this repository for a quick overview of the visualizations.
+2. **Static Version:** View the `DashboardPDF.pdf` in this repository for a quick overview of the visualizations.
 
-## 📈 Dashboard Preview
-*(Note: You can add screenshots of your dashboard here to make the README look even better)*
+
